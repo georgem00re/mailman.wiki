@@ -1,3 +1,0 @@
-React Components
-- RequestEditor
-- ResponseViewer
